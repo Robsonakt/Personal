@@ -1,0 +1,222 @@
+object FrmRelatorioMedidas: TFrmRelatorioMedidas
+  Left = 0
+  Top = 0
+  Caption = 'FrmRelatorioMedidas'
+  ClientHeight = 783
+  ClientWidth = 795
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object rlr_RelatorioMedidas: TRLReport
+    Left = 0
+    Top = 0
+    Width = 794
+    Height = 1123
+    DataSource = dmConexoes.dsEstoque
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlack
+    Font.Height = -13
+    Font.Name = 'Arial'
+    Font.Style = []
+    PageSetup.PaperSize = fpCustom
+    PageSetup.PaperWidth = 210.000000000000000000
+    PageSetup.PaperHeight = 297.000000000000000000
+    Transparent = False
+    object RLBand_Cabecalho: TRLBand
+      Left = 38
+      Top = 38
+      Width = 718
+      Height = 67
+      BandType = btHeader
+      Borders.Sides = sdCustom
+      Borders.DrawLeft = False
+      Borders.DrawTop = False
+      Borders.DrawRight = False
+      Borders.DrawBottom = True
+      object RLSystemInfo1: TRLSystemInfo
+        Left = 0
+        Top = 0
+        Width = 39
+        Height = 16
+        Align = faLeftTop
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = False
+        Borders.DrawRight = False
+        Borders.DrawBottom = False
+        Text = ''
+      end
+      object RLLabel_Cabecalho: TRLLabel
+        Left = 315
+        Top = 22
+        Width = 88
+        Height = 22
+        Align = faCenter
+        Caption = 'Relat'#243'rio'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -19
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object RLSystemInfo2: TRLSystemInfo
+        Left = 647
+        Top = 0
+        Width = 71
+        Height = 19
+        Align = faRightTop
+        AutoSize = False
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = False
+        Borders.DrawRight = False
+        Borders.DrawBottom = False
+        Info = itHour
+        Text = ''
+      end
+    end
+    object RLBand1: TRLBand
+      Left = 38
+      Top = 105
+      Width = 718
+      Height = 40
+      BandType = btTitle
+      Borders.Sides = sdCustom
+      Borders.DrawLeft = False
+      Borders.DrawTop = False
+      Borders.DrawRight = False
+      Borders.DrawBottom = True
+      object RLLabel1: TRLLabel
+        Left = 3
+        Top = 6
+        Width = 38
+        Height = 16
+        Caption = 'Nome'
+      end
+      object RLLabel2: TRLLabel
+        Left = 280
+        Top = 6
+        Width = 59
+        Height = 16
+        Caption = 'Endereco'
+      end
+      object RLLabel3: TRLLabel
+        Left = 503
+        Top = 6
+        Width = 52
+        Height = 16
+        Caption = 'Telefone'
+      end
+      object RLLabel4: TRLLabel
+        Left = 647
+        Top = 6
+        Width = 58
+        Height = 16
+        Caption = 'Data Cad'
+      end
+    end
+    object RLSubDetail1: TRLSubDetail
+      Left = 38
+      Top = 145
+      Width = 718
+      Height = 32
+      DataSource = dmConexoes.dsEstoque
+      object RLBand2: TRLBand
+        Left = 0
+        Top = 0
+        Width = 718
+        Height = 29
+        object RLDBText2: TRLDBText
+          Left = 280
+          Top = 10
+          Width = 217
+          Height = 16
+          AutoSize = False
+          DataField = 'endereco'
+          DataSource = dmConexoes.dsConsulta
+          Text = ''
+        end
+        object RLDBText1: TRLDBText
+          Left = 0
+          Top = 10
+          Width = 254
+          Height = 16
+          DataField = 'nome'
+          DataSource = dmConexoes.dsConsulta
+          Text = ''
+        end
+        object RLDBText4: TRLDBText
+          Left = 503
+          Top = 6
+          Width = 90
+          Height = 16
+          DataField = 'telefone'
+          DataSource = dmConexoes.dsConsulta
+          Text = ''
+        end
+        object RLDBText5: TRLDBText
+          Left = 599
+          Top = 6
+          Width = 117
+          Height = 16
+          DataField = 'datacadastrocliente'
+          DataSource = dmConexoes.dsConsulta
+          Text = ''
+        end
+      end
+    end
+    object RLSubDetail2: TRLSubDetail
+      Left = 38
+      Top = 177
+      Width = 718
+      Height = 88
+      object RLBand_Superiores: TRLBand
+        Left = 0
+        Top = 0
+        Width = 718
+        Height = 33
+        object RLLabel5: TRLLabel
+          Left = 305
+          Top = 5
+          Width = 108
+          Height = 22
+          Align = faCenter
+          Caption = 'Superiores'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -19
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object RLBand_NameSup: TRLBand
+        Left = 0
+        Top = 33
+        Width = 718
+        Height = 33
+        object RLLabel6: TRLLabel
+          Left = 305
+          Top = 5
+          Width = 108
+          Height = 22
+          Align = faCenter
+          Caption = 'Superiores'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -19
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+    end
+  end
+end

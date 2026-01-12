@@ -1,0 +1,22 @@
+program FrentedePersonal;
+
+uses
+  Vcl.Forms,
+  untPrincipal in 'untPrincipal.pas' {FrmFrentedeSistema},
+  untCadastroAluno in 'untCadastroAluno.pas' {frmCadastroAluno},
+  untConsultaAluno in 'untConsultaAluno.pas' {frmConsultaAluno},
+  dmConexao in 'dmConexao.pas' {dmConexoes: TDataModule},
+  untRelatorioMedidas in 'untRelatorioMedidas.pas' {FrmRelatorioMedidas};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TFrmFrentedeSistema, FrmFrentedeSistema);
+  Application.CreateForm(TfrmCadastroAluno, frmCadastroAluno);
+  Application.CreateForm(TfrmConsultaAluno, frmConsultaAluno);
+  Application.CreateForm(TdmConexoes, dmConexoes);
+  Application.CreateForm(TFrmRelatorioMedidas, FrmRelatorioMedidas);
+  Application.Run;
+end.

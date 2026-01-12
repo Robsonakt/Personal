@@ -1,0 +1,141 @@
+object FrmFrentedeSistema: TFrmFrentedeSistema
+  Left = 0
+  Top = 0
+  Caption = 'Frente do Personal'
+  ClientHeight = 577
+  ClientWidth = 882
+  Color = 8947848
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poScreenCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Panel2: TPanel
+    Left = 0
+    Top = 536
+    Width = 882
+    Height = 41
+    Align = alBottom
+    Caption = 'R.R Technology'
+    Color = clBackground
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Height = -11
+    Font.Name = 'Tempus Sans ITC'
+    Font.Style = []
+    ParentBackground = False
+    ParentFont = False
+    TabOrder = 0
+  end
+  object pnMenu: TPanel
+    Left = 0
+    Top = 0
+    Width = 185
+    Height = 536
+    Align = alLeft
+    TabOrder = 1
+    object pnTituloMenu: TPanel
+      Left = 1
+      Top = 1
+      Width = 183
+      Height = 41
+      Align = alTop
+      Caption = 'Menu'
+      Color = 6710886
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -21
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 0
+    end
+    object Mensalidades: TPanel
+      Left = 1
+      Top = 140
+      Width = 183
+      Height = 49
+      Align = alTop
+      BevelOuter = bvNone
+      Caption = 'MENSALIDADE ALUNOS'
+      Color = 6710886
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 1
+      OnMouseEnter = pnCadastroCliMouseEnter
+      OnMouseLeave = MensalidadesMouseLeave
+    end
+    object pnCadastroCli: TPanel
+      Left = 1
+      Top = 42
+      Width = 183
+      Height = 49
+      Align = alTop
+      BevelOuter = bvNone
+      Caption = 'CADASTRO ALUNO'
+      Color = 6710886
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 2
+      OnClick = pnCadastroCliClick
+      OnMouseEnter = pnCadastroCliMouseEnter
+      OnMouseLeave = pnCadastroCliMouseLeave
+    end
+    object PnConsultaCli: TPanel
+      Left = 1
+      Top = 91
+      Width = 183
+      Height = 49
+      Align = alTop
+      BevelOuter = bvNone
+      Caption = 'CONSULTA MEDIDAS'
+      Color = 6710886
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 3
+      OnClick = PnConsultaCliClick
+      OnMouseEnter = pnCadastroCliMouseEnter
+      OnMouseLeave = PnConsultaCliMouseLeave
+    end
+    object pnControleMe: TPanel
+      Left = 1
+      Top = 189
+      Width = 183
+      Height = 47
+      Align = alTop
+      BevelOuter = bvNone
+      Caption = 'CONTROLE '
+      Color = 6710886
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 4
+      OnMouseEnter = pnCadastroCliMouseEnter
+      OnMouseLeave = pnControleMeMouseLeave
+    end
+  end
+end
