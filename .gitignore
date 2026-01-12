@@ -1,0 +1,67 @@
+# ========================
+# Delphi / Lazarus / Windows
+# ========================
+
+# Projetos Delphi
+*.dproj
+*.dproj.local
+*.identcache
+*.res
+*.stat
+*.cfg
+*.dcu
+*.~*         # arquivos temporários do Delphi
+*.bak
+*.local
+*.cache
+
+# Forms compilados
+*.dfm
+
+# Executáveis e binários
+*.exe
+*.dll
+*.lib
+*.bpl
+*.obj
+*.o
+*.a
+
+# Diretórios de build / output
+Win32/
+Win64/
+Debug/
+Release/
+build/
+bin/
+
+# ========================
+# IDEs
+# ========================
+.vscode/
+.idea/
+__history/
+
+# ========================
+# Logs e temporários
+# ========================
+*.log
+*.tmp
+*.swp
+*.lock
+
+# ========================
+# Sistema
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Android / Flutter (caso use)
+# ========================
+.android/
+.gradle/
+local.properties
+*.apk
+*.keystore
